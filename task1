@@ -3,5 +3,7 @@
 int main()
 {
     printf("Hello world");
+    prinf("Business Computing ans Data Analytics");
+    printf("Reg No:BBC/2607/0925/DAY")
     return 0;
 }
